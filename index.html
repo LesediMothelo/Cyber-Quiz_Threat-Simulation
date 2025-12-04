@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Quiz — Threat Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Cyber Quiz • Threat Simulator</h1>
+      <p class="sub">Learn by doing — spot phishing, pick strong passwords, and practise triage.</p>
+    </header>
+
+    <section id="menu" class="card">
+      <label for="nameInput">Your name (optional)</label>
+      <input id="nameInput" placeholder="your name" />
+      <div class="row">
+        <button id="startBtn">Start Quiz</button>
+        <button id="reviewBtn">Review Questions</button>
+      </div>
+      <div id="best" class="muted"></div>
+    </section>
+
+    <section id="quiz" class="card hidden">
+      <div id="qHeader">
+        <h2 id="qTitle"></h2>
+        <div id="qProgress" class="muted"></div>
+      </div>
+      <p id="qText" class="qtext"></p>
+      <div id="answers" class="answers"></div>
+      <div class="controls">
+        <button id="nextBtn" disabled>Next</button>
+        <button id="quitBtn">Quit</button>
+      </div>
+      <div id="explain" class="explain muted"></div>
+    </section>
+
+    <section id="summary" class="card hidden">
+      <h2>Results</h2>
+      <p id="scoreText"></p>
+      <div id="advice" class="muted"></div>
+      <div class="row">
+        <button id="retryBtn">Retry</button>
+        <button id="shareBtn">Copy Link</button>
+      </div>
+    </section>
+
+    <footer class="muted">
+      © 2025. Coded and deployed by <a href="https://www.linkedin.com/in/lesedi-mothelo/" target="_blank">
+        Lesedi Mothelo</a
+      > for portfolio — IT support & Cybersecurity practice.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
